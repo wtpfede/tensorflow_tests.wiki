@@ -21,7 +21,7 @@ install jupyter
 
     pip install jupyter
 
-startup server (optional: use nohup =no hangup, to prevent server to quit after logout).
+startup server (optional: use nohup =no hangup, to prevent server to quit after logout instead of &disown).
 
     cd myfolder/mypath/whatever
     mkdir notebooks
