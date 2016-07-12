@@ -26,7 +26,7 @@ startup server (optional: use nohup =no hangup, to prevent server to quit after 
     cd myfolder/mypath/whatever
     mkdir notebooks
     cd notebooks
-    jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser 
+    jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser & disown
 
 normally you'd see a confirm message with an IP address in your console
 
