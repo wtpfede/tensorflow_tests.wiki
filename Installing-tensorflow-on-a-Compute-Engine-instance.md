@@ -1,19 +1,14 @@
 ##ON COMPUTE ENGINE:
 set up working environment and update linux distro repositories
 
+    sudo su
     apt-get update
     apt-get install -yq git build-essential supervisor python python-dev python-pip libffi-dev libssl-dev
+    pip install --upgrade pip
 
 check info for your machine
     
     gcloud info
-
-make a directory
-
-    sudo su
-    mkdir downloads
-    cd downloads
-    pip install --upgrade pip
 
 install tensorflow (change TF_BINARY_URL to latest version)
 
