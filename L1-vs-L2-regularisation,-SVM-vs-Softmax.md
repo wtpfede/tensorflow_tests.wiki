@@ -33,3 +33,8 @@ As a result, L1 is linear and will go to zero when optimizing. This means it wil
 
 The higher your lambda parameter (or the lower your tolerance), the more coefficients will lie on an axis (aka be either 0 or 1) in the case of L1/lasso, or be near 1 or 0 probability with L2/ridge
 
+## but how many parameters are there?
+
+In a shallow linear model there will always be WxC + C parameters, where W is the length of the array input (= the number of inputs), and C the number of output classes.
+
+     Parameters = (W+1)*C
