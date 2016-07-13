@@ -5,18 +5,21 @@ there are two main scoring function:
 1. Support Vector Machine
 2. Softmax
 
-1. SVM calculates a weight regularisation for each class different from the correct class using the following formula:
+**SVM** calculates a weight regularisation for each class different from the correct class using the following formula:
 
 
-          Loss= sum: max(0, scoreCurrentClass-scoreCorrectClass+HyperparamDelta). 
+      Loss= sum: max(0, scoreCurrentClass-scoreCorrectClass+HyperparamDelta). 
 
 
 this means the solution only gets regularized if the correct score is at leaste HyperDelta larger than the scoreCurrentClass.
 We mostly use the linear version, but there is also an L2 squared version avalaible.
 We will then use a stochastic or deterministic gradient descent to understand in which hyperdimension our model needs to move to reach a minimum (that is, to minimize the loss function
 
-2. Softmax does not output scores but probabilities between 0 and 1. It uses the following formula
+**Softmax** does not output scores but probabilities between 0 and 1. It uses the following formula
 
+      Loss = -log( exponentials(parameter)/sum: exponentials(parameters))
+
+of course in this case we should regularize the classScores to have small values (or risk overflow when dividing). A rule of thumb is that the vector should be translated so that **the highest value is 0**
 
 
 ## choosing the correct regularization parameter
