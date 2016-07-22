@@ -1,4 +1,4 @@
-for Compute Engine
+# for Compute Engine
 
 1. open Puttygen
 2. generate and save private_key.ppk
@@ -7,7 +7,8 @@ for Compute Engine
 5. connect using putty
 
 
-for BigQUery
+# for BigQUery
+
 1. open IAM & Admin
 2. create service account, choose 'furnish a new private key
 3. download json key
